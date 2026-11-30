@@ -3,6 +3,7 @@ import path from "node:path";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  experimental: { agentUpgrade: "security" },
   turbopack: { root: path.resolve(import.meta.dirname) },
   async headers() {
     return [
